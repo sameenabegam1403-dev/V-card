@@ -1,0 +1,22 @@
+.card{
+    height: 400px;
+    width: 300px;
+    border: 2px solid black;
+    padding: 5px;
+    margin: 5px;
+    background-color: wheat;
+    border-top-left-radius: 5%;
+    border-top-right-radius: 5%;
+    border-bottom-left-radius: 5%;
+    border-bottom-right-radius: 5%;
+    align-items: center;
+}
+img{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+}
+body{
+
+    text-align: center;
+}
